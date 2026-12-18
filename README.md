@@ -2,6 +2,14 @@
 
 Automation bot for Clash of Clans that uses computer vision and behavior trees to manage your village automatically.
 
+## Tech stack
+
+Python · OpenCV (template matching) · PyAutoGUI · mss (screen capture) · NumPy · Pillow
+
+## Status
+
+Personal/educational automation project. It drives the real game UI on screen, so it depends on the reference images in `clash_of_clans_bot/images/` matching your game resolution and language. See the warnings at the end before running it.
+
 ## Features
 
 - Automatic resource collection (gold and elixir)
@@ -137,7 +145,7 @@ This structure ensures that:
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/your-username/clash-of-clans-bot.git
+git clone https://github.com/jatizon/clash-of-clans-bot.git
 cd clash-of-clans-bot
 ```
 
@@ -251,7 +259,7 @@ Contributions are welcome. To contribute:
 
 ## License
 
-This project is licensed under the MIT License. See the `LICENSE` file for more details.
+No license file is included in this repository yet.
 
 ## Contact
 
